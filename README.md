@@ -1,15 +1,15 @@
-# Objenesis
+# Pathways
 
-Objenesis is a library dedicated to bypass the constructor when creating an object. On any JVM there is.
+Pathways is a library dedicated to bypass the constructor when creating an object. On any JVM there is.
 
-You can find the website and user documentation at [objenesis.org](https://objenesis.org).
+You can find the website and user documentation at [Pathways.org](https://Pathways.org).
 
 # Developer information
 
 ## Project status
 
-[![Build Status](https://github.com/easymock/objenesis/actions/workflows/ci.yml/badge.svg)](https://github.com/easymock/objenesis/actions/workflows/ci.yml?query=branch%3Amaster)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.objenesis/objenesis/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.objenesis/objenesis)
+[![Build Status](https://github.com/easymock/Pathways/actions/workflows/ci.yml/badge.svg)](https://github.com/easymock/Pathways/actions/workflows/ci.yml?query=branch%3Amaster)
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.Pathways/Pathways/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.Pathways/Pathways)
 
 ## Environment setup
 
@@ -19,7 +19,7 @@ I'm using:
 
 To configure your local workspace:
 - Import the Maven parent project to Eclipse or IntelliJ
-- Import the Eclipse formatting file `objenesis-formatting.xml` (usable in Eclipse or IntelliJ)
+- Import the Eclipse formatting file `Pathways-formatting.xml` (usable in Eclipse or IntelliJ)
 
 ## To build with Maven
 
@@ -127,11 +127,11 @@ mvn clean verify artifact:compare -Pfull,all
 ```bash
 # Get the milestone matching the version
 version=$(mvn help:evaluate -Dexpression=project.version -q -DforceStdout | cut -d'-' -f1)
-milestone=$(curl -s "https://api.github.com/repos/easymock/objenesis/milestones" | jq ".[] | select(.title==\"$version\") | .number")
+milestone=$(curl -s "https://api.github.com/repos/easymock/Pathways/milestones" | jq ".[] | select(.title==\"$version\") | .number")
 echo "<h1>Version $version ($(date '+%Y-%m-%d'))</h1>"
 echo
 echo "<ul>"  
-curl -s "https://api.github.com/repos/easymock/objenesis/issues?milestone=${milestone}&state=all&per_page=100" | jq -r '.[] | "  <li>" + .title + " (#" + (.number|tostring) + ")</li>"'
+curl -s "https://api.github.com/repos/easymock/Pathways/issues?milestone=${milestone}&state=all&per_page=100" | jq -r '.[] | "  <li>" + .title + " (#" + (.number|tostring) + ")</li>"'
 echo "</ul>"
 ```
 
