@@ -27,7 +27,15 @@
 
   <name>Objenesis</name>
   <description>A library for instantiating Java objects</description>
-  <url>http://objenesis.org</url>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.objenesis</groupId>
+      <artifactId>objenesis-test</artifactId>
+      <version>${project.version}</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
 
   <build>
     <plugins>
