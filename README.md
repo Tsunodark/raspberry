@@ -1,4 +1,4 @@
-# Lean
+# enumeration
 
 Pathways is a library dedicated to bypass the constructor when creating an object. On any JVM there is.
 
