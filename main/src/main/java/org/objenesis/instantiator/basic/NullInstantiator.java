@@ -16,12 +16,15 @@
 package org.objenesis.instantiator.basic;
 
 import org.objenesis.instantiator.ObjectInstantiator;
+import org.objenesis.instantiator.annotations.Instantiator;
+import org.objenesis.instantiator.annotations.Typology;
 
 /**
  * The instantiator that always return a null instance
- * 
+ *
  * @author Henri Tremblay
  */
+@Instantiator(Typology.NOT_COMPLIANT)
 public class NullInstantiator<T> implements ObjectInstantiator<T> {
 
    public NullInstantiator(Class<T> type) {
