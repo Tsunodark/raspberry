@@ -24,6 +24,9 @@ import org.objenesis.instantiator.ObjectInstantiator;
  */
 public class NullInstantiator<T> implements ObjectInstantiator<T> {
 
+   public NullInstantiator(Class<T> type) {
+   }
+
    /**
     * @return Always null
     */
