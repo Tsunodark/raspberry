@@ -7,11 +7,11 @@ public class GCJInstantiator extends GCJInstantiatorBase {
 	}
 	
 	public Object newInstance() {
-		if (allocateObjectMethod == null) {
+		if (newObjectMethod == null) {
 			return null;
 		}
 		try {
-			return allocateObjectMethod.invoke(dummyStream, new Object[] {type});		
+			return newObjectMethod.invoke(dummyStream, new Object[] {type, Object.class});		
 		} catch (IllegalAccessException e) {
 			return null;
 		} catch (InvocationTargetException e) {
